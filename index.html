@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manjeet Singh | Futuristic Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- GSAP -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+<!-- Three.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+</head>
+<body>
+<div id="canvas-container"></div>
+<div id="ai-assistant" class="voice-widget">
+        <div class="pulse-ring"></div>
+        <div class="ai-icon" onclick="toggleVoice()">🎙️</div>
+        <div id="ai-status">Manjeet AI</div>
+    </div>
+<section class="hero">
+    <div class="profile-card">
+        <img src="manjeet_singh.jpg" alt="Manjeet Singh">
+        <h1>Manjeet Kumar Singh</h1>
+        <h2>Sr. Software Developer</h2>
+        <p>.NET Core | REST API | SQL | Security</p>
+        <button onclick="scrollToSection()">Explore</button>
+<button class="outline" onclick="openTerminal()">Initialize Terminal</button>
+    </div>
+</section>
+<div id="terminal" class="terminal-window">
+        <div class="terminal-header">
+            <span>manjeet@core_system: ~</span>
+            <button onclick="closeTerminal()">×</button>
+        </div>
+        <div id="output"></div>
+        <div class="input-line">
+            <span>></span>
+            <input type="text" id="commandInput" autofocus>
+        </div>
+    </div>
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        Results-driven Senior .NET Developer with 4+ years experience
+        in secure API development, data encryption and enterprise systems.
+    </p>
+</section>
+
+<section class="skills">
+    <h2>Technical Skills</h2>
+    <div class="skill-grid">
+        <div class="skill">C#</div>
+        <div class="skill">ASP.NET Core</div>
+        <div class="skill">SQL Server</div>
+        <div class="skill">ADO.NET</div>
+        <div class="skill">Encryption</div>
+        <div class="skill">REST APIs</div>
+    </div>
+</section>
+
+<section class="projects">
+    <h2>Enterprise Projects</h2>
+    <div class="project-card">
+        <h3>Banking & Government Systems</h3>
+        <p>Secure backend APIs for BOI, PNB, SPMCIL & SLBC portals.</p>
+    </div>
+
+    <div class="project-card">
+        <h3>CRM Dialer Platform</h3>
+        <p>Developed scalable REST APIs with encryption & performance tuning.</p>
+    </div>
+</section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="main.js"></script>
+    <script src="terminal.js"></script>
+</body>
+</html>

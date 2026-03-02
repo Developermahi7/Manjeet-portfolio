@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: white;
+    overflow-x: hidden;
+}
+
+#canvas-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(0,255,255,0.3);
+    transform-style: preserve-3d;
+    transition: 0.4s;
+}
+
+.profile-card:hover {
+    transform: rotateY(10deg) rotateX(5deg);
+}
+
+.profile-card img {
+    width: 180px;
+    border-radius: 50%;
+    border: 3px solid cyan;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 30px;
+    border: none;
+    background: cyan;
+    color: black;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    box-shadow: 0 0 20px cyan;
+}
+
+section {
+    padding: 100px 10%;
+}
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    background: rgba(0,255,255,0.1);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: 0.4s;
+}
+
+.skill:hover {
+    background: cyan;
+    color: black;
+    transform: scale(1.1);
+}
+
+.project-card {
+    background: rgba(255,255,255,0.05);
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 30px;
+    transition: 0.4s;
+}
+
+.project-card:hover {
+    box-shadow: 0 0 30px cyan;
+}
+/* Add these styles to your existing style.css */
+:root {
+    --neon-cyan: #00ffff;
+    --dark-bg: #030712;
+}
+
+.voice-widget {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    cursor: pointer;
+    text-align: center;
+}
+
+.ai-icon {
+    width: 60px;
+    height: 60px;
+    background: var(--neon-cyan);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 0 20px var(--neon-cyan);
+}
+
+.pulse-ring {
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    border: 2px solid var(--neon-cyan);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(2); opacity: 0; }
+}
+
+.terminal-window {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    max-width: 600px;
+    height: 400px;
+    background: rgba(0, 0, 0, 0.9);
+    border: 1px solid var(--neon-cyan);
+    padding: 20px;
+    z-index: 2000;
+    font-family: 'Courier New', monospace;
+    box-shadow: 0 0 50px rgba(0, 255, 255, 0.2);
+}
+
+.input-line { display: flex; gap: 10px; }
+#commandInput { 
+    background: transparent; 
+    border: none; 
+    color: var(--neon-cyan); 
+    outline: none; 
+    width: 100%;
+}
